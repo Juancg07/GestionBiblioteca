@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="700.0" prefWidth="1000.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.MenuController">
+
+   <left>
+      <VBox alignment="CENTER" prefHeight="619.0" prefWidth="220.0"
+            spacing="40.0"
+            style="-fx-background-color: #87CEFA;"
+            BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false"
+                    onAction="#volverPrincipal"
+                    style="-fx-background-color: #87CEFA;"
+                    text="Inicio">
+               <font>
+                  <Font name="System Bold" size="18.0"/>
+               </font>
+            </Button>
+
+            <Button mnemonicParsing="false"
+                    onAction="#abrirLibros"
+                    style="-fx-background-color: #87CEFA;"
+                    text="Gestión de Libros">
+               <font>
+                  <Font name="System Bold" size="18.0"/>
+               </font>
+            </Button>
+
+            <Button mnemonicParsing="false"
+                    onAction="#abrirAutores"
+                    style="-fx-background-color: #87CEFA;"
+                    text="Gestión de autores">
+               <font>
+                  <Font name="System Bold" size="18.0"/>
+               </font>
+            </Button>
+
+            <Button mnemonicParsing="false"
+                    onAction="#abrirSalir"
+                    style="-fx-background-color: #87CEFA;"
+                    text="Salir">
+               <font>
+                  <Font name="System Bold" size="18.0"/>
+               </font>
+            </Button>
+         </children>
+      </VBox>
+   </left>
+
+   <center>
+      <VBox alignment="CENTER"
+            prefHeight="682.0" prefWidth="751.0"
+            style="-fx-background-color: #87CEFA;"
+            BorderPane.alignment="CENTER">
+         <children>
+            <Label alignment="CENTER"
+                   text="Bienvenido a la Biblioteca">
+               <font>
+                  <Font name="System Bold" size="36.0"/>
+               </font>
+            </Label>
+
+            <Label text="Seleccione una opción del menú para comenzar">
+               <font>
+                  <Font size="24.0"/>
+               </font>
+            </Label>
+         </children>
+      </VBox>
+   </center>
+
+   <top>
+      <HBox alignment="CENTER"
+            prefHeight="100.0" prefWidth="200.0"
+            style="-fx-background-color: #2879B8; -fx-padding: 15;"
+            BorderPane.alignment="CENTER">
+         <children>
+            <Label alignment="CENTER"
+                   style="-fx-text-fill: white;"
+                   text="Biblioteca - Menú principal">
+               <font>
+                  <Font size="24.0"/>
+               </font>
+            </Label>
+         </children>
+      </HBox>
+   </top>
+
+   <bottom>
+      <HBox alignment="CENTER"
+            prefHeight="100.0" prefWidth="200.0"
+            style="-fx-background-color: #87CEFA; -fx-padding: 10;"
+            BorderPane.alignment="CENTER">
+         <children>
+            <Label text="Sistema de gestión de biblioteca"/>
+         </children>
+      </HBox>
+   </bottom>
+
+</BorderPane>

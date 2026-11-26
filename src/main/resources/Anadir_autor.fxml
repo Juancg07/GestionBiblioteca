@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="700.0" prefWidth="1000.0"
+            style="-fx-background-color: #87CEFA;"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.MenuController">
+
+   <center>
+      <VBox alignment="TOP_CENTER" spacing="60.0"
+            style="-fx-background-color: #87CEFA;">
+
+         <children>
+            <HBox alignment="CENTER" spacing="20.0">
+               <Label text="Id Autor">
+                  <font><Font name="System Bold" size="18.0"/></font>
+               </Label>
+               <TextField fx:id="campoIdAutor"/>
+            </HBox>
+
+            <HBox alignment="CENTER" spacing="20.0">
+               <Label text="Nombre">
+                  <font><Font name="System Bold" size="18.0"/></font>
+               </Label>
+               <TextField fx:id="campoNombreAutor"/>
+            </HBox>
+
+            <HBox alignment="CENTER" spacing="20.0">
+               <Label text="Apellido">
+                  <font><Font name="System Bold" size="18.0"/></font>
+               </Label>
+               <TextField fx:id="campoApellidosAutor"/>
+            </HBox>
+
+            <HBox alignment="CENTER" spacing="20.0">
+               <Label text="Nacionalidad">
+                  <font><Font name="System Bold" size="18.0"/></font>
+               </Label>
+               <TextField fx:id="campoNacionalidad"/>
+            </HBox>
+
+            <HBox alignment="CENTER" spacing="20.0">
+               <Label text="Fecha Nac">
+                  <font><Font name="System Bold" size="18.0"/></font>
+               </Label>
+               <TextField fx:id="campoFechaNacimiento"/>
+            </HBox>
+         </children>
+      </VBox>
+   </center>
+
+   <bottom>
+      <HBox alignment="CENTER" prefHeight="100.0" spacing="100.0">
+         <children>
+            <Button text="Guardar"
+                    onAction="#guardarAutor"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white;">
+               <font><Font size="18.0"/></font>
+            </Button>
+
+            <Button text="Cancelar"
+                    onAction="#volverAutores"
+                    style="-fx-background-color: #F44336; -fx-text-fill: white;">
+               <font><Font size="18.0"/></font>
+            </Button>
+
+            <Button text="Volver" onAction="#volverAutores">
+               <font><Font size="18.0"/></font>
+            </Button>
+         </children>
+      </HBox>
+   </bottom>
+
+   <top>
+      <HBox alignment="CENTER" prefHeight="100.0"
+            style="-fx-background-color: #5DADE2;">
+         <children>
+            <Label text="Añadir autor">
+               <font><Font name="System Bold" size="24.0"/></font>
+            </Label>
+         </children>
+      </HBox>
+   </top>
+
+</BorderPane>

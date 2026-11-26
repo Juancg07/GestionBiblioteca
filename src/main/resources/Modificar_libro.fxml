@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity"
+            minHeight="-Infinity" minWidth="-Infinity"
+            prefHeight="700.0" prefWidth="1000.0"
+            style="-fx-background-color: #87CEFA;"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.MenuController">
+
+   <center>
+      <VBox alignment="TOP_CENTER" spacing="10.0"
+            style="-fx-background-color: #87CEFA;"
+            BorderPane.alignment="CENTER">
+         <children>
+            <HBox alignment="CENTER" prefHeight="50.0" spacing="20.0">
+               <children>
+                  <Label text="Id Libro">
+                     <font><Font name="System Bold" size="18.0"/></font>
+                  </Label>
+                  <TextField fx:id="campoIdLibro"/>
+               </children>
+            </HBox>
+
+            <HBox alignment="CENTER" prefHeight="50.0" spacing="20.0">
+               <children>
+                  <Label text="Título">
+                     <font><Font name="System Bold" size="18.0"/></font>
+                  </Label>
+                  <TextField fx:id="campoTitulo"/>
+               </children>
+            </HBox>
+
+            <HBox alignment="CENTER" prefHeight="50.0" spacing="20.0">
+               <children>
+                  <Label text="Autor">
+                     <font><Font name="System Bold" size="18.0"/></font>
+                  </Label>
+                  <TextField fx:id="campoAutorLibro"/>
+               </children>
+            </HBox>
+
+            <HBox alignment="CENTER" prefHeight="50.0" spacing="20.0">
+               <children>
+                  <Label text="Ubicación">
+                     <font><Font name="System Bold" size="18.0"/></font>
+                  </Label>
+                  <TextField fx:id="campoUbicacion"/>
+               </children>
+            </HBox>
+
+            <HBox alignment="CENTER" prefHeight="50.0" spacing="20.0">
+               <children>
+                  <Label text="Edición">
+                     <font><Font name="System Bold" size="18.0"/></font>
+                  </Label>
+                  <TextField fx:id="campoEdicion"/>
+               </children>
+            </HBox>
+
+            <HBox alignment="CENTER" prefHeight="50.0" spacing="20.0">
+               <children>
+                  <Label text="Nº Página">
+                     <font><Font name="System Bold" size="18.0"/></font>
+                  </Label>
+                  <TextField fx:id="campoNumeroPaginas"/>
+               </children>
+            </HBox>
+
+            <HBox alignment="CENTER" prefHeight="50.0" spacing="20.0">
+               <children>
+                  <Label text="Sinopsis">
+                     <font><Font name="System Bold" size="18.0"/></font>
+                  </Label>
+                  <TextField fx:id="campoSinopsis"/>
+               </children>
+            </HBox>
+
+            <HBox alignment="CENTER" prefHeight="50.0" spacing="20.0">
+               <children>
+                  <Label text="Tipo">
+                     <font><Font name="System Bold" size="18.0"/></font>
+                  </Label>
+                  <TextField fx:id="campoTipo"/>
+               </children>
+            </HBox>
+
+            <HBox alignment="CENTER" prefHeight="50.0" spacing="20.0">
+               <children>
+                  <Label text="Año">
+                     <font><Font name="System Bold" size="18.0"/></font>
+                  </Label>
+                  <TextField fx:id="campoAnio"/>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </center>
+
+   <bottom>
+      <HBox alignment="CENTER" prefHeight="100.0" spacing="100.0"
+            BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false"
+                    onAction="#modificarLibro"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white;"
+                    text="Guardar">
+               <font><Font size="18.0"/></font>
+            </Button>
+
+            <Button mnemonicParsing="false"
+                    onAction="#volverLibros"
+                    style="-fx-background-color: #F44336; -fx-text-fill: white;"
+                    text="Cancelar">
+               <font><Font size="18.0"/></font>
+            </Button>
+
+            <Button mnemonicParsing="false"
+                    onAction="#volverLibros"
+                    text="Volver">
+               <font><Font size="18.0"/></font>
+            </Button>
+         </children>
+      </HBox>
+   </bottom>
+
+   <top>
+      <HBox alignment="CENTER" prefHeight="100.0"
+            style="-fx-background-color: #5DADE2;"
+            BorderPane.alignment="CENTER">
+         <children>
+            <Label text="Modificar libro">
+               <font><Font name="System Bold" size="24.0"/></font>
+            </Label>
+         </children>
+      </HBox>
+   </top>
+</BorderPane>
